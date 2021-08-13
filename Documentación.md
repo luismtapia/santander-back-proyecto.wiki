@@ -8,23 +8,33 @@
 * css-loader
 * sass-loader
 
+## Babel
+* @babel/core: Esta es la librería principal.
+* @babel/preset-env: Preset con las características más recientes de JavaScript.
+* babel-loader: Loader de webpack.
+
 ***
 
-Para instalar:
+Para instalar los componentes a utilizar:
 
-`npm install --save-dev webpack webpack-cli html-webpack-plugin`
+`npm install --save-dev dependencias dependencias`
 
-ó tambien
+ó también se puede utilizar
 
-`npm i -D webpack webpack-cli html-webpack-plugin`
+`npm i -D dependencias dependencias`
+Donde -D: Development, i: install
+
+**Instalación de dependencias**
+```javascript
+npm i -D webpack webpack-cli html-webpack-plugin webpack-dev-server sass
+
+//loaders
+npm i -D css-loader style-loader sass-loader html-loader @babel/core @babel/preset-env babel-loader
+```
 
 **Scripts**
-
-**Loaders**
-
-
-## Webpack DevServer
-
-## Babel
-
+```javascript
+"start": "webpack serve --mode development --open",
+"build": "webpack --mode production",
+```
 
