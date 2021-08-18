@@ -27,7 +27,7 @@ npm run start
 * css-loader
 * sass-loader
 
-## Babel
+# Babel
 * @babel/core: Esta es la librería principal.
 * @babel/preset-env: Preset con las características más recientes de JavaScript.
 * babel-loader: Loader de webpack.
@@ -56,7 +56,7 @@ npm i -D css-loader style-loader sass-loader html-loader @babel/core @babel/pres
 "start": "webpack serve --mode development --open",
 "build": "webpack --mode production",
 ```
-## Semantic UI
+# Semantic UI
 El diseño de interfaces del sitio web está basado en el framework [Semantic UI](https://semantic-ui.com/) que trabaja de forma responsiva elementos de HTML y CSS. Proporciona soporte intuitivo para desktop, tablet y mobile, haciendo aun más fácil la integración con las interfaces.
 
 A continuación, se listan los elementos utilizados en el proyecto:
@@ -87,7 +87,7 @@ Modules
 * [Accordion](https://semantic-ui.com/modules/accordion.html)
 * [Dropdown](https://semantic-ui.com/modules/dropdown.html)
 
-## APIs consumidas de [TheMealDB](https://www.themealdb.com/)
+# APIs consumidas de [TheMealDB](https://www.themealdb.com/)
 
 | # | Target| Link | Use |
 | --- | --- | --- | --- |
@@ -101,5 +101,5 @@ Modules
 
 
 
-## Estructura del sitio (Páginas, scripts, hojas de estilo, Webpack, Babel)
+# Estructura del sitio (Páginas, scripts, hojas de estilo, Webpack, Babel)
 
