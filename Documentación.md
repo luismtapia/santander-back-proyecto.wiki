@@ -83,5 +83,19 @@ Modules
 * [Accordion](https://semantic-ui.com/modules/accordion.html)
 * [Dropdown](https://semantic-ui.com/modules/dropdown.html)
 
+## APIs consumidas de [TheMealDB](https://www.themealdb.com/)
 
+| # | Target| Link | Use |
+| --- | --- | --- | --- |
+| 1 | Search meal by name|www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata | Search only meal name |
+|2|Get the 25 first meals|www.themealdb.com/api/json/v1/1/search.php?s|Get first 25 recipes|
+|3|List all meals by first letter|www.themealdb.com/api/json/v1/1/search.php?f=a|Get all the recipes whose food name begins with the search letter|
+|4|Lookup full meal details by id|www.themealdb.com/api/json/v1/1/lookup.php?i=52772|Get recipe by id|
+|5|Lookup a single random meal|www.themealdb.com/api/json/v1/1/random.php|Use general for get a single random meal|
+|6|List all meal categories|www.themealdb.com/api/json/v1/1/categories.php|Use general for get categories with details|
+|7|Ingredient Thumbnail Images| (www.themealdb.com/images/ingredients/Lime.png/)<br>(www.themealdb.com/images/ingredients/Lime-Small.png) |Mode of obtaining the images of the ingredients|
+
+
+
+## Estructura del sitio (Páginas, scripts, hojas de estilo, Webpack, Babel)
 
