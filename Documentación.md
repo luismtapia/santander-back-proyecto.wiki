@@ -1,3 +1,22 @@
+# Instrucciones
+Para clonar este repositorio se debe abrir la consola y ejecutar los siguientes comandos:
+
+```git
+git clone https://github.com/14030598/santander-back-proyecto
+```
+
+Abrir el folder en el editor de su preferencia y en la terminal ejecutar los siguientes comandos:
+_(Nota: debe tener instalado node con npm incluído)_
+
+```npm
+npm install
+npm run start
+```
+
+`npm install` instala todas las dependencias incluidos en package.json
+
+`npm run start` es el script para ejecutar el servidor de webpack y carga el bundle de webpack
+
 # Webpack
 
 * [webpack](https://webpack.js.org/): Esta es la librería principal.
