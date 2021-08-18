@@ -103,4 +103,4 @@ Modules
 
 # Estructura del sitio (Páginas, scripts, hojas de estilo, Webpack, Babel)
 
-![Estructura del Sitio](https://github.com/14030598/santander-back-proyecto/blob/e218b0220f8c19c2206e9865e44211de43e2f697/src/assets/images/estructura_sitio.jpg)
+![Estructura del Sitio](https://github.com/14030598/santander-back-proyecto/blob/master/src/assets/images/estructura_sitio.jpg)
