@@ -62,11 +62,15 @@ El diseño de interfaces del sitio web está basado en el framework [Semantic UI
 A continuación, se listan los elementos utilizados en el proyecto:
 
 Elements
+* [Container](https://semantic-ui.com/elements/container.html#/definition)
 * [Divider](https://semantic-ui.com/elements/divider.html)
 * [Header](https://semantic-ui.com/elements/header.html)
 * [Icon](https://semantic-ui.com/elements/icon.html)
 * [Image](https://semantic-ui.com/elements/image.html)
 * [Input](https://semantic-ui.com/elements/input.html)
+* [Label](https://semantic-ui.com/elements/label.html)
+* [List](https://semantic-ui.com/elements/list.html)
+* [Loader](https://semantic-ui.com/elements/loader.html)
 * [Placeholder](https://semantic-ui.com/elements/placeholder.html)
 * [Segment](https://semantic-ui.com/elements/segment.html)
 * [Step](https://semantic-ui.com/elements/step.html)
