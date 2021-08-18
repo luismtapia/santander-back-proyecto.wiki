@@ -57,7 +57,7 @@ npm i -D css-loader style-loader sass-loader html-loader @babel/core @babel/pres
 "build": "webpack --mode production",
 ```
 ## Semantic UI
-El diseño de interfaces del sitio web está basado en el framework [Semantic UI](https://semantic-ui.com/) que trabaja de forma responsiva elementos de HTML y CSS. Proporciona soporte para desktop, tablet y mobile, haciendo aun más fácil la integración con las interfaces.
+El diseño de interfaces del sitio web está basado en el framework [Semantic UI](https://semantic-ui.com/) que trabaja de forma responsiva elementos de HTML y CSS. Proporciona soporte intuitivo para desktop, tablet y mobile, haciendo aun más fácil la integración con las interfaces.
 
 A continuación, se listan los elementos utilizados en el proyecto:
 
@@ -70,12 +70,15 @@ Elements
 * [Placeholder](https://semantic-ui.com/elements/placeholder.html)
 * [Segment](https://semantic-ui.com/elements/segment.html)
 * [Step](https://semantic-ui.com/elements/step.html)
+
 Collections
 * [Grid](https://semantic-ui.com/collections/grid.html)
 * [Menu](https://semantic-ui.com/collections/menu.html)
+
 Views
 * [Card](https://semantic-ui.com/views/card.html)
 * [Item](https://semantic-ui.com/views/item.html)
+
 Modules
 * [Accordion](https://semantic-ui.com/modules/accordion.html)
 * [Dropdown](https://semantic-ui.com/modules/dropdown.html)
