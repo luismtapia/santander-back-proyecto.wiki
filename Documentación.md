@@ -1,5 +1,13 @@
 # [Video](https://drive.google.com/file/d/1sL5DL2_dnwTisIs2dnlbdBHG_iqHHYJ-/view?usp=sharing)
 
+# Historias de usuario
+- [X] Mostrar en la UI un input para ingresar texto y un botón para generar la búsqueda.
+- [x] Utilizar la siguiente API para obtener los resultados: TheMealDB
+- [x] Mostrar los resultados usando las imágenes de las recetas.
+- [x] Al seleccionar una imagen se deben desplegar los detalles de la receta, es decir, los ingredientes y las instrucciones.
+- [x] Mostrar en la UI un botón secundario para desplegar una receta aleatoria.
+
+
 # Instrucciones
 Para clonar este repositorio se debe abrir la consola y ejecutar los siguientes comandos:
 
@@ -169,6 +177,10 @@ Modules
 # Estructura del sitio (Páginas, scripts, hojas de estilo, Webpack, Babel)
 
 ![Estructura del Sitio](https://github.com/14030598/santander-back-proyecto/blob/master/src/assets/images/estructura_sitio.jpg)
+
+Donde:
+* el archivo search se encarga de hacer las peticiones al API a través de la función getConsulta(url)
+* 
 
 # Flujo de trabajo
 > Para gestión de proyectos (organización) de trabajo se propuso utilizar [Kanban](https://github.com/14030598/santander-back-proyecto/projects/1)
