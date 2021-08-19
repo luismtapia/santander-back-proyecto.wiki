@@ -14,24 +14,87 @@ npm run start
 ```
 
 `npm install` instala todas las dependencias incluidos en package.json
-
 `npm run start` es el script para ejecutar el servidor de webpack y carga el bundle de webpack
 
-# Webpack
+# Webpack Dependencies
 
 * [webpack](https://webpack.js.org/): Esta es la librería principal.
 * [webpack-cli](https://webpack.js.org/api/cli/): Nos permite ejecutar webpack desde la línea de comandos.
 * [html-webpack-plugin](https://webpack.js.org/plugins/html-webpack-plugin/): Simplifica la creación de archivos HTML que ejecuten bundles de webpack.
-* html-loader
-* style-loader
 * css-loader
+* html-loader
+* html-webpack-plugin
+* sass
 * sass-loader
+* style-loader
+
+## Configuración de webpack
+```javascript
+const path = require('path');
+const HtmlWebpackPlugin = require('html-webpack-plugin');
+
+module.exports = {
+  entry: {
+    main: './src/js/index.js'
+  },
+  output: {
+    path: path.resolve(__dirname, 'dist'),
+    filename: 'bundle.js'
+  },
+  plugins: [
+    new HtmlWebpackPlugin({
+      filename: 'index.html',
+      template: './index.html',
+      chunks: ['main']
+    }),
+    new HtmlWebpackPlugin({
+      filename: 'detalles.html',
+      template: './src/detalles.html',
+      excludeChunks: ['main']
+    })
+  ],
+  module: {
+    rules: [
+      {
+        test: /.m?js$/,
+        exclude: /node_modules/,
+        use: {
+          loader: "babel-loader",
+          options: {
+            presets: ['@babel/preset-env']
+          }
+        }
+      },
+      {
+        test: /\.(sa|sc|c)ss$/i,
+        use: [
+          "style-loader",
+          "css-loader",
+          "sass-loader",
+        ],
+      },
+      {
+        test: /\.(png|svg|jpg|jpeg|gif)$/i,
+        type: 'asset/resource',
+      },
+      {
+        test: /\.html$/i,
+        loader: 'html-loader',
+      },
+    ],
+  },
+  devServer: {
+    contentBase: path.resolve(__dirname, 'dist')
+  }
+}
+```
 
 # Babel
 * @babel/core: Esta es la librería principal.
 * @babel/preset-env: Preset con las características más recientes de JavaScript.
 * babel-loader: Loader de webpack.
-
+* @babel/plugin-transform-runtime
+* `@babel/runtime`
 ***
 
 Para instalar los componentes a utilizar:
@@ -104,3 +167,5 @@ Modules
 # Estructura del sitio (Páginas, scripts, hojas de estilo, Webpack, Babel)
 
 ![Estructura del Sitio](https://github.com/14030598/santander-back-proyecto/blob/master/src/assets/images/estructura_sitio.jpg)
+
+
