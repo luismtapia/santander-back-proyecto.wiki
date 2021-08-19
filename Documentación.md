@@ -1,3 +1,5 @@
+# [Video](https://drive.google.com/file/d/1sL5DL2_dnwTisIs2dnlbdBHG_iqHHYJ-/view?usp=sharing)
+
 # Instrucciones
 Para clonar este repositorio se debe abrir la consola y ejecutar los siguientes comandos:
 
@@ -108,10 +110,10 @@ Donde -D: Development, i: install
 
 **Instalación de dependencias**
 ```javascript
-npm i -D webpack webpack-cli html-webpack-plugin webpack-dev-server sass
+npm i -D webpack webpack-cli html-webpack-plugin webpack-dev-server sass ...todas las dependencias separadas por espacio
 
 //loaders
-npm i -D css-loader style-loader sass-loader html-loader @babel/core @babel/preset-env babel-loader
+npm i -D css-loader style-loader sass-loader html-loader @babel/core @babel/preset-env babel-loader ...todas las dependencias separadas por espacio
 ```
 
 **Scripts**
@@ -168,4 +170,9 @@ Modules
 
 ![Estructura del Sitio](https://github.com/14030598/santander-back-proyecto/blob/master/src/assets/images/estructura_sitio.jpg)
 
+# Flujo de trabajo
+> Para gestión de proyectos (organización) de trabajo se propuso utilizar [Kanban](https://github.com/14030598/santander-back-proyecto/projects/1)
 
+> Para creación de funcionalidades y mejoras se utilizaron [issues](https://github.com/14030598/santander-back-proyecto/issues)
+
+> Para aprobación de cambios se hicieron mediante [Pull request](https://github.com/14030598/santander-back-proyecto/pulls)
